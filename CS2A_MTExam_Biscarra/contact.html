@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Ilocos Sur</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <script src="JS/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Ilocos Sur</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+    </header>
+
+    <section class="hero contact-hero">
+      <h2>Contact Us</h2>
+    </section>
+
+    <div class="contact-container">
+      <section class="contact-form">
+        <h3>Send us a message</h3>
+        <form onsubmit="submitForm(event)">
+          <label>Name:</label>
+          <input type="text" required />
+          <label>Email:</label>
+          <input type="email" required />
+          <label>Message:</label>
+          <textarea required></textarea>
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+
+      <aside>
+        <h3>Visit Us</h3>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18..."
+          width="300"
+          height="200"
+          style="border: 0"
+          allowfullscreen
+        ></iframe>
+        <div class="profile">
+          <img src="assets/profile.png" alt="Profile" />
+          <p><strong>Anthony James Biscarra</strong></p>
+          <p>Email: jamesanthonyragcabiscarra@gmail.com</p>
+          <p>Phone: 0992-022-3061</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <p>© Anthony James Biscarra 2025</p>
+    </footer>
+  </body>
+</html>

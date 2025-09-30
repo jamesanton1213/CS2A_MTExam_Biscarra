@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ilocos Sur Tourism</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <script src="JS/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>Ilocos Sur</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Discover the Beauty of Ilocos Sur</h2>
+    <p>Explore breathtaking tourist spots and authentic local products.</p>
+  </section>
+
+  <section>
+    <h2>Top Tourist Spots & Adventures</h2>
+    <div class="spots">
+      <div class="card">
+        <div class="spot">
+          <img src="assets/Vigan Heritage Village.png" alt="Vigan Heritage Village">
+          <h3>Vigan Heritage Village</h3>
+          <p>Walk through the preserved Spanish colonial town and admire cobblestone streets.</p>
+          <p>#Vigan #Heritage #Culture #History #Travel</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="spot">
+          <img src="assets/Bantay.jpg" alt="Bantay Bell Tower">
+          <h3>Bantay Bell Tower</h3>
+          <p>A historical watchtower offering panoramic views of Ilocos Sur.</p>
+          <p>#Bantay #Tower #History #Heritage #IlocosSur</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="spot">
+          <img src="assets/Calle.jpg" alt="Calle Crisologo">
+          <h3>Calle Crisologo</h3>
+          <p>A famous street known for its antique houses and horse-drawn carriages.</p>
+          <p>#CalleCrisologo #SpanishEra #Culture #Heritage #Travel</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Authentic Local Products</h2>
+    <div class="products">
+      <div class="product">
+        <div class="product-card">
+          <img src="assets/Vigan Longganisa.jpg" alt="Vigan Longganisa">
+          <h3>Vigan Longganisa</h3>
+          <p>Famous garlicky sausage delicacy.</p>
+          <p>₱150 / pack</p>
+          <button onclick="addToCart('Vigan Longganisa')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Vigan Longganisa')">Remove from Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-card">
+          <img src="assets/Vigan Empanada.jpg" alt="Vigan Empanada">
+          <h3>Vigan Empanada</h3>
+          <p>Crispy and tasty local delicacy.</p>
+          <p>₱50 / piece</p>
+          <button onclick="addToCart('Vigan Empanada')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Vigan Empanada')">Remove from Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-card">
+          <img src="assets/Bagnet.jpg" alt="Bagnet">
+          <h3>Bagnet</h3>
+          <p>Crispy deep-fried pork belly specialty of Ilocos.</p>
+          <p>₱350 / 1⁄2 kilo</p>
+          <button onclick="addToCart('Bagnet')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Bagnet')">Remove from Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-card">
+          <img src="assets/Abel.jpg" alt="Abel Iloco">
+          <h3>Abel Iloco</h3>
+          <p>Handwoven traditional fabric of Ilocos.</p>
+          <p>₱500 / meter</p>
+          <button onclick="addToCart('Abel Iloco')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Abel Iloco')">Remove from Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-card">
+          <img src="assets/Sukang Ilocos.jpg" alt="Sukang Iloko">
+          <h3>Sukang Iloko</h3>
+          <p>Local sugarcane vinegar, perfect for longganisa and bagnet.</p>
+          <p>₱100 / bottle</p>
+          <button onclick="addToCart('Sukang Iloko')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Sukang Iloko')">Remove from Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-card">
+          <img src="assets/Chichacorn.jpg" alt="Chichacorn">
+          <h3>Chichacorn</h3>
+          <p>Crunchy corn snack famous in the Ilocos region.</p>
+          <p>₱120 / pack</p>
+          <button onclick="addToCart('Chichacorn')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Chichacorn')">Remove from Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-card">
+          <img src="assets/Tupig.jpg" alt="Tupig">
+          <h3>Tupig</h3>
+          <p>Sweet sticky rice delicacy wrapped in banana leaves.</p>
+          <p>₱20 / piece</p>
+          <button onclick="addToCart('Tupig')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Tupig')">Remove from Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-card">
+          <img src="assets/Kalamay.jpg" alt="Kalamay">
+          <h3>Kalamay</h3>
+          <p>Sticky rice dessert with coconut milk and sugar.</p>
+          <p>₱80 / pack</p>
+          <button onclick="addToCart('Kalamay')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Kalamay')">Remove from Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-card">
+          <img src="assets/Basi.jpg" alt="Basi Wine">
+          <h3>Basi Wine</h3>
+          <p>Traditional sugarcane wine of Ilocos.</p>
+          <p>₱250 / bottle</p>
+          <button onclick="addToCart('Basi Wine')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Basi Wine')">Remove from Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-card">
+          <img src="assets/okoy.jpg" alt="Okoy">
+          <h3>Okoy</h3>
+          <p>Deep-fried shrimp fritters, a savory Ilocano delicacy.</p>
+          <p>₱50 / piece</p>
+          <button onclick="addToCart('Okoy')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Okoy')">Remove from Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-card">
+          <img src="assets/royal bibingka.jpg" alt="Royal Bibingka">
+          <h3>Royal Bibingka</h3>
+          <p>Chewy rice cake with cheese and butter topping.</p>
+          <p>₱100 / box</p>
+          <button onclick="addToCart('Royal Bibingka')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Royal Bibingka')">Remove from Cart</button>
+        </div>
+      </div>
+      <div class="product">
+        <div class="product-card">
+          <img src="assets/garlic.jpg" alt="Ilocos Garlic">
+          <h3>Ilocos Garlic</h3>
+          <p>High-quality native garlic known for its strong flavor.</p>
+          <p>₱200 / kilo</p>
+          <button onclick="addToCart('Ilocos Garlic')">Add to Cart</button>
+          <button class="remove-btn" onclick="removeFromCart('Ilocos Garlic')">Remove from Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <p>&copy; 2025 Ilocos Sur Tourism</p>
+  </footer>
+</body>
+</html>
